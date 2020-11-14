@@ -1,0 +1,1 @@
+For this game, I will being using [Kenney Assets ](https://www.kenney.nl/assets?q=2d) since the art works very well with a ton of 2D games. This is also to accommodate for the amount of time given for this project. 
